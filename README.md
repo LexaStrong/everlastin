@@ -24,7 +24,7 @@ The website is an architectural luxury web application inspired by the **Spaciaz
 | **Company Slogan** | *Where quality meets ambition* |
 | **Main Headline** | `THE RIGHT WATERPROOFING TODAY, A SAFER TOMORROW.` |
 | **Core Mission** | Waterproofing isn’t just a treatment, it’s protection, keeping your home safe from seepage, dampness and long-term damage. |
-| **Direct Call Line** | `+233 20 451 3321` (`tel:+233204513321`) |
+| **Direct Call Line** | `+233 20 451 3321` (`tel:+233204513321`) / `+233 55 092 8247` (`tel:+233550928247`) |
 | **WhatsApp Enquiries** | `+233 55 774 6582` (`https://wa.me/233557746582` with pre-configured service enquiry templates) |
 | **Official Email** | `everlastingfadoo@gmail.com` (Site Inspection Request destination) |
 | **Operations Address** | Madina Estate (`GK-018-2938`), Accra, Greater Accra Region, Ghana |
