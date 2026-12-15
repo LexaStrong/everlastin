@@ -27,8 +27,8 @@
   --border-light: rgba(17, 19, 18, 0.08);
   --border-dark: rgba(255, 255, 255, 0.1);
 
-  --font-display: 'Syne', sans-serif;
-  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   --radius-xs: 8px;
   --radius-sm: 14px;
@@ -62,9 +62,13 @@ html {
 
 body {
   font-family: var(--font-body);
+  font-size: 1rem;
   background-color: var(--bg-main);
   color: var(--text-dark);
-  line-height: 1.6;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
   overflow-x: clip;
 }
 
@@ -316,7 +320,7 @@ button {
 .nav-logo .brand-name {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   letter-spacing: -0.02em;
   color: var(--text-dark);
   line-height: 1.1;
@@ -350,13 +354,13 @@ button {
 
 .nav-links a {
   color: var(--text-dark);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   background: transparent;
   border: none;
   padding: 0.3rem 0.5rem;
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
   transition: color 0.3s ease;
   position: relative;
@@ -808,12 +812,11 @@ button {
   background-color: var(--accent-lime);
 }
 
-/* Heading reduced by 2x from 3.8rem to 1.9rem */
 .hero-title {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.9rem;
-  line-height: 1.2;
+  font-size: clamp(2.15rem, 3.6vw, 3.05rem);
+  line-height: 1.12;
   letter-spacing: -0.025em;
   color: var(--text-dark);
   margin-bottom: 16px;
@@ -840,10 +843,10 @@ button {
 }
 
 .hero-description {
-  font-size: 0.94rem;
+  font-size: 1.02rem;
   color: var(--text-muted);
-  line-height: 1.55;
-  max-width: 440px;
+  line-height: 1.65;
+  max-width: 460px;
   margin-bottom: 24px;
 }
 
@@ -1040,7 +1043,7 @@ button {
     aspect-ratio: 16 / 10;
   }
   .hero-title {
-    font-size: 1.75rem;
+    font-size: 2.35rem;
   }
 }
 
@@ -1079,13 +1082,13 @@ button {
     font-size: 0.75rem;
   }
   .hero-title {
-    font-size: 1.55rem;
-    line-height: 1.2;
+    font-size: 1.9rem;
+    line-height: 1.16;
     margin-bottom: 14px;
   }
   .hero-description {
-    font-size: 0.92rem;
-    line-height: 1.55;
+    font-size: 0.95rem;
+    line-height: 1.6;
     margin-bottom: 20px;
   }
   .hero-actions-row {
@@ -1149,7 +1152,7 @@ button {
     min-height: 210px;
   }
   .hero-title {
-    font-size: 1.32rem;
+    font-size: 1.6rem;
     word-break: break-word;
   }
   .hero-bottom-stats-row {
@@ -1213,10 +1216,10 @@ button {
 
 .section-heading-lg {
   font-family: var(--font-display);
-  font-size: 2.7rem;
+  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
   font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   color: var(--text-dark);
   margin-bottom: 16px;
 }
@@ -1725,10 +1728,10 @@ button {
 
 .different-heading {
   font-family: var(--font-display);
-  font-size: 2.8rem;
+  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
   font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   color: var(--text-dark);
   margin-bottom: 20px;
 }
@@ -2287,8 +2290,10 @@ button {
 
 .calc-title {
   font-family: var(--font-display);
-  font-size: 2.2rem;
+  font-size: clamp(1.65rem, 2.4vw, 2.1rem);
   font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--text-dark);
   margin-bottom: 8px;
 }
@@ -2550,10 +2555,10 @@ button {
 
 .contact-title {
   font-family: var(--font-display);
-  font-size: 2.8rem;
+  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
   font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   color: var(--text-dark);
   margin-bottom: 18px;
 }
@@ -2651,8 +2656,10 @@ button {
 
 .form-title {
   font-family: var(--font-display);
-  font-size: 1.8rem;
+  font-size: 1.65rem;
   font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--text-dark);
   margin-bottom: 6px;
 }

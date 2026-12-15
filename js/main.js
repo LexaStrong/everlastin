@@ -370,7 +370,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `Hello Everlasting Fadoo Company Limited,\n\nI would like to make an enquiry regarding your waterproofing services:\n• Service Required: ${service}\n• Estimated Area: ${area} m²\n• Property Type: ${prop}\n• Urgency: ${urgency}\n\nPlease let me know your availability for an inspection and quotation.`
       );
 
-      window.open(`https://wa.me/233204513321?text=${msg}`, '_blank', 'noopener,noreferrer');
+      window.open(`https://wa.me/233557746582?text=${msg}`, '_blank', 'noopener,noreferrer');
     });
   }
 
@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!val.trim()) return 'Please enter a phone or WhatsApp number.';
         const digits = val.replace(/\D/g, '');
         if (digits.length < 9 || digits.length > 15) {
-          return 'Please enter a valid 9 to 15 digit phone number (e.g. 055 774 6582).';
+          return 'Please enter a valid 9 to 15 digit phone number (e.g. 020 451 3321).';
         }
         return '';
       }
@@ -535,7 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fallbackMailtoLink.href = `mailto:everlastingfadoo@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
       }
       if (fallbackWhatsAppLink) {
-        fallbackWhatsAppLink.href = `https://wa.me/233204513321?text=${mailtoBody}`;
+        fallbackWhatsAppLink.href = `https://wa.me/233557746582?text=${mailtoBody}`;
       }
 
       try {

@@ -24,8 +24,8 @@ The website is an architectural luxury web application inspired by the **Spaciaz
 | **Company Slogan** | *Where quality meets ambition* |
 | **Main Headline** | `THE RIGHT WATERPROOFING TODAY, A SAFER TOMORROW.` |
 | **Core Mission** | Waterproofing isn’t just a treatment, it’s protection, keeping your home safe from seepage, dampness and long-term damage. |
-| **Direct Call Line** | `+233 55 774 6582` (`tel:+233557746582`) |
-| **WhatsApp Enquiries** | `+233 20 451 3321` (`https://wa.me/233204513321` with pre-configured service enquiry templates) |
+| **Direct Call Line** | `+233 20 451 3321` (`tel:+233204513321`) |
+| **WhatsApp Enquiries** | `+233 55 774 6582` (`https://wa.me/233557746582` with pre-configured service enquiry templates) |
 | **Official Email** | `everlastingfadoo@gmail.com` (Site Inspection Request destination) |
 | **Operations Address** | Madina Estate (`GK-018-2938`), Accra, Greater Accra Region, Ghana |
 
@@ -68,7 +68,7 @@ Every service features dedicated category filtering, technical specifications, a
 
 ### Lead Generation & Contact Routing
 - **Email Site Inspection Form**: Submits inspection requests directly to `everlastingfadoo@gmail.com` via FormSubmit AJAX (`https://formsubmit.co/ajax/everlastingfadoo@gmail.com`) with an automatic pre-populated `mailto:everlastingfadoo@gmail.com` fallback if the user is offline.
-- **Pre-Configured WhatsApp Deep Links**: Every WhatsApp CTA across the navbar, hero, 11 service cards, calculator, and contact section opens `https://wa.me/233204513321` with a context-specific enquiry message.
+- **Pre-Configured WhatsApp Deep Links**: Every WhatsApp CTA across the navbar, hero, 11 service cards, calculator, and contact section opens `https://wa.me/233557746582` with a context-specific enquiry message.
 
 ---
 
