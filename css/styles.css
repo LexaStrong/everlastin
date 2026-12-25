@@ -1424,12 +1424,144 @@ button {
   object-fit: cover;
 }
 
+/* Core Values List (Card 3) */
+.core-values-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.core-values-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #f5f7fc;
+  line-height: 1.35;
+}
+
+.core-values-list li i {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent-lime-muted);
+  border: 1px solid var(--accent-lime-border);
+  color: var(--accent-lime);
+  font-size: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Vision & Mission Statements */
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.vm-card {
+  border-radius: var(--radius-xl);
+  padding: 34px 32px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.vm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.vm-card-vision {
+  background: var(--bg-white);
+  color: var(--text-dark);
+  border-top: 4px solid var(--brand-blue);
+}
+
+.vm-card-mission {
+  background: var(--bg-dark);
+  color: #ffffff;
+  border-color: var(--border-dark);
+  border-top: 4px solid var(--brand-gold);
+  box-shadow: var(--shadow-dark);
+}
+
+.vm-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.vm-icon-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.vm-card-vision .vm-icon-badge {
+  background: rgba(0, 43, 140, 0.1);
+  color: var(--brand-blue);
+}
+
+.vm-card-mission .vm-icon-badge {
+  background: var(--accent-lime-muted);
+  color: var(--brand-gold);
+}
+
+.vm-label {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.vm-card-vision .vm-label {
+  color: var(--brand-blue);
+}
+
+.vm-card-mission .vm-label {
+  color: var(--brand-gold);
+}
+
+.vm-text {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.vm-card-vision .vm-text {
+  color: var(--text-muted);
+}
+
+.vm-card-mission .vm-text {
+  color: var(--text-light-muted);
+}
+
 @media (max-width: 992px) {
   .trio-cards-grid {
     grid-template-columns: 1fr;
   }
+  .vision-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
   .trio-card {
     min-height: auto;
+  }
+  .vm-card {
+    padding: 28px 24px;
   }
 }
 
@@ -3361,6 +3493,19 @@ button {
 .modal-video-footer p {
   font-size: 0.88rem;
   color: var(--text-muted);
+  margin: 0;
+}
+
+.modal-video-footer--caption {
+  margin-top: 16px;
+  padding-top: 14px;
+}
+
+.modal-video-caption {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-dark);
   margin: 0;
 }
 

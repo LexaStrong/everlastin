@@ -536,10 +536,13 @@
             <div class="trio-card-num">03.</div>
             <div class="trio-card-body">
               <h3 class="trio-card-title">Core values</h3>
-              <p class="trio-card-desc">
-                To empower property owners with cutting-edge waterproofing solutions that safeguard asset equity and
-                drive structural durability.
-              </p>
+              <ul class="core-values-list" aria-label="Everlasting Fadoo Core Values">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Integrity</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Reliability</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Durability</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Customer Trust</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Excellence</li>
+              </ul>
             </div>
             <!-- Miniature House/Foundation Visual matching reference -->
             <div class="trio-card-foundation-img">
@@ -556,6 +559,31 @@
             </div>
           </div>
 
+        </div>
+
+        <!-- Vision & Mission Statements -->
+        <div class="vision-mission-grid">
+          <div class="vm-card vm-card-vision">
+            <div class="vm-card-header">
+              <span class="vm-icon-badge" aria-hidden="true"><i class="fa-solid fa-eye"></i></span>
+              <span class="vm-label">Vision Statement</span>
+            </div>
+            <p class="vm-text">
+              To become Ghana's most trusted waterproofing company, known for protecting homes and buildings with lasting
+              quality and excellence.
+            </p>
+          </div>
+          <div class="vm-card vm-card-mission">
+            <div class="vm-card-header">
+              <span class="vm-icon-badge" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></span>
+              <span class="vm-label">Mission Statement</span>
+            </div>
+            <p class="vm-text">
+              Our mission is to provide reliable, affordable, and long-lasting waterproofing solutions for roofs,
+              basements, foundations, water tanks, swimming pools, and all concrete structures, using quality materials
+              and professional workmanship to keep every building safe, dry, and everlasting.
+            </p>
+          </div>
         </div>
 
       </div>
@@ -1610,18 +1638,12 @@
 
   <!-- VIDEO MODAL POPUP -->
   <div class="modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle"
-    aria-describedby="videoModalDesc" aria-hidden="true">
+    aria-hidden="true">
     <div class="modal-dialog">
       <button type="button" class="modal-close-btn" id="closeVideoBtn" aria-label="Close video demonstration modal">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
       <div class="modal-video-card">
-        <div class="modal-video-header">
-          <div class="pill-category">FIELD DEMONSTRATION</div>
-          <h3 id="videoModalTitle">Water Supply Pipe &amp; Waterproofing Seal Process</h3>
-          <p id="videoModalDesc">Watch our field demonstration of pipe sealing, pressure-tested joints, and structural
-            leak prevention.</p>
-        </div>
         <div class="video-placeholder-container">
           <video id="demoVideoPlayer" class="modal-video-player" controls playsinline preload="metadata"
             poster="images/torch-membrane-wall.webp">
@@ -1629,8 +1651,8 @@
             Your browser does not support HTML5 video playback.
           </video>
         </div>
-        <div class="modal-video-footer">
-          <p>Every application is backed by our written leak-free workmanship warranty.</p>
+        <div class="modal-video-footer modal-video-footer--caption">
+          <h3 id="videoModalTitle" class="modal-video-caption">Water Supply Pipe &amp; Waterproofing Seal Process</h3>
           <a href="https://wa.me/233557746582?text=Hello%20Everlasting%20Fadoo%20Company%20Limited,%20I%20want%20to%20book%20a%20site%20inspection."
             target="_blank" rel="noopener noreferrer" class="btn-primary-lime">
             <i class="fa-brands fa-whatsapp"></i>
